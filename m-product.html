@@ -72,6 +72,18 @@ details.fq p{margin:12px 0 0;font-size:15px;line-height:1.7;color:#4A554D}
 .hs{display:flex;gap:12px;overflow-x:auto;padding:0 16px;scrollbar-width:none}.hs>*{flex:none}</style>
 <style>.m{width:100%!important;max-width:480px;margin:0 auto;overflow:visible!important}nav[aria-label="Quick links"]{position:fixed!important;max-width:480px;margin:0 auto}.m>div[style*="position:absolute;left:0;right:0;bottom:0"]{position:fixed!important;max-width:480px;margin:0 auto}body{background:#fff}</style>
 <style>a{cursor:pointer}.proto{position:fixed;left:12px;bottom:12px;pointer-events:none;z-index:99;background:#1C2A22;color:#fff;font:600 11px Inter,sans-serif;padding:6px 10px;border-radius:999px;opacity:.75}</style>
+<style>
+#drw{position:fixed;inset:0;z-index:200;display:none}#drw.on{display:block}
+#drw .bg{position:absolute;inset:0;background:rgba(10,30,20,.45)}
+#drw a{text-decoration:none}#drw .pn{position:absolute;left:0;top:0;bottom:0;width:86%;max-width:360px;background:#fff;overflow-y:auto;box-shadow:8px 0 30px rgba(0,0,0,.2);font-family:Inter,system-ui,sans-serif;animation:sl .25s ease}
+@keyframes sl{from{transform:translateX(-100%)}to{transform:none}}
+#drw .row{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;border-bottom:1px solid #EEF1EF;font-weight:600;font-size:15px;color:#1C2A22!important}
+#drw details summary{list-style:none;cursor:pointer}#drw details summary::-webkit-details-marker{display:none}
+#drw details[open]>summary .pl{transform:rotate(45deg)}
+#drw .sub{padding:4px 20px 12px 32px;display:flex;flex-direction:column;background:#F8FAF8}
+#drw .sub a{padding:9px 0;font-size:14px;color:#1C2A22!important}
+#drw .sub h5{margin:12px 0 2px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#12794D}
+</style>
 </head>
 <body>
 
@@ -79,7 +91,7 @@ details.fq p{margin:12px 0 0;font-size:15px;line-height:1.7;color:#4A554D}
 <div class="pg">
 <div class="m" style="padding-bottom:76px"><div style="background:#0B5536;color:#fff;font-size:12px;text-align:center;padding:8px 10px"><strong>Free shipping in Mumbai</strong> on orders above ₹2,000</div>
 <header style="background:#fff;border-bottom:1px solid #E6ECE8;position:sticky;top:0;z-index:10;padding:8px 10px 12px;display:flex;flex-direction:column;gap:10px">
-<div style="display:flex;align-items:center;gap:4px"><button aria-label="Open menu" style="width:44px;height:44px;border:0;background:transparent"><svg aria-hidden="true" fill="none" height="24" stroke="#1C2A22" stroke-width="2" viewbox="0 0 24 24" width="24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+<div style="display:flex;align-items:center;gap:4px"><button aria-label="Open menu" onclick="document.getElementById('drw').classList.add('on')" style="width:44px;height:44px;border:0;background:transparent"><svg aria-hidden="true" fill="none" height="24" stroke="#1C2A22" stroke-width="2" viewbox="0 0 24 24" width="24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
 <a href="m-index.html" style="background:#043927;border-radius:10px;padding:4px 10px;display:flex"><img alt="IC Organic" src="img-4e0bca0a4154.webp" style="height:32px;display:block"/></a><span style="flex:1"></span>
 <a aria-label="Account" href="m-account.html" style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:#1C2A22!important"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="22"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"></path></svg></a>
 <a aria-label="Cart" href="m-my-account.html" style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:#1C2A22!important;position:relative"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="22"><path d="M3 4h2l2.4 11h11L21 7H6.2"></path><circle cx="9" cy="20" r="1.4"></circle><circle cx="18" cy="20" r="1.4"></circle></svg><span style="position:absolute;top:6px;right:4px;background:#12794D;color:#fff;font-size:10px;border-radius:999px;padding:0 5px">0</span></a></div>
@@ -129,5 +141,13 @@ details.fq p{margin:12px 0 0;font-size:15px;line-height:1.7;color:#4A554D}
 </div>
 
 
+<div id="drw"><div class="bg" onclick="document.getElementById('drw').classList.remove('on')"></div><div class="pn">
+<div style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px 12px 20px;background:#043927"><img src="img-4e0bca0a4154.webp" alt="IC Organic" style="height:34px"><button aria-label="Close menu" onclick="document.getElementById('drw').classList.remove('on')" style="width:44px;height:44px;border:0;background:transparent;color:#fff;font-size:28px">×</button></div>
+<a class="row" href="m-index.html">Home</a>
+<details open><summary class="row" style="color:#12794D">Our Products <span class="pl" style="font-size:20px;transition:transform .2s">+</span></summary><div class="sub"><h5>Categories</h5><a href="m-category.html">Organic Salad &amp; Smoothie</a><a href="m-category.html">Organic Cold-Pressed Oil</a><a href="m-category.html">Organic Fruits and Vegetables</a><a href="m-category.html">Organic Sweeteners</a><a href="m-category.html">Organic Ghee</a><a href="m-category.html">Organic Millets and Quinoa</a><a href="m-category.html">Organic Rice and Wheat</a><a href="m-category.html">Organic Pulses</a><a href="m-category.html">Organic Spices and Seasonings</a><a href="m-category.html">Milk</a><a href="m-categories.html" style="color:#12794D!important;font-weight:700">Show all categories →</a><h5>Brands</h5><a href="m-category.html">IC Organic</a><a href="m-category.html">Gourmestan</a><a href="m-category.html">Wild Date</a><a href="m-category.html">Praakritik</a><a href="m-category.html">Two Brothers Organic Farms</a><a href="m-category.html">Naturally Yours</a><a href="m-category.html">Natureland</a><a href="m-category.html">Pure N Sure</a><a href="m-category.html">Conscious Food</a><a href="m-category.html">Herbal Strategi</a><a href="m-brands.html" style="color:#12794D!important;font-weight:700">Show all brands →</a></div></details>
+<a class="row" href="m-about.html">About</a><a class="row" href="m-careers.html">Careers</a><a class="row" href="m-index.html#blog">Blog</a><a class="row" href="m-contact.html">Contact</a>
+<details><summary class="row">Account <span class="pl" style="font-size:20px;transition:transform .2s">+</span></summary><div class="sub"><a href="m-account.html">My Account</a><a href="m-my-account.html">Cart</a></div></details>
+<div style="padding:18px 20px;display:flex;flex-direction:column;gap:10px;font-size:14px"><a href="tel:+919808334334" style="color:#1C2A22!important">📞 +91 98083 34334</a><a href="https://wa.me/919820998500" style="color:#1FA855!important;font-weight:600">💬 WhatsApp us</a><span style="color:#5B675F">Free shipping in Mumbai on orders above ₹2,000</span></div>
+</div></div>
 </body>
 </html>
